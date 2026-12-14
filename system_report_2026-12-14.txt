@@ -1,0 +1,30 @@
+=============================
+Username: isiko
+Bash Version 5.2.21(1)-release
+Current Date and Time:
+Mon Dec 14 19:19:03 EAT 2026
+Working directory:
+/home/isiko/CyberLab/Automation/systemReporter
+Disk Usage: 
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         223G  139G   84G  63% /usr/lib/wsl/drivers
+/dev/sdd       1007G  3.0G  953G   1% /
+none            1.9G   44K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.8M  1.9G   1% /init
+none            1.9G  484K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             223G  139G   84G  63% /mnt/c
+tmpfs           387M   20K  387M   1% /run/user/1000
+Memory Usage: 
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       431Mi       3.4Gi       3.5Mi       117Mi       3.4Gi
+Swap:          1.0Gi          0B       1.0Gi
+===========================
+ REPORT COMPLETED          
+===========================
